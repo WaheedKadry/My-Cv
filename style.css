@@ -1,0 +1,178 @@
+/* 
+==========================
+== Start General styles ==
+========================== 
+*/
+@page {
+  size: A4;
+  margin: 0;
+}
+:root {
+  /* colors */
+  --main-c: #000;
+  --head-c: #2c3e50;
+  --sub-title-c: #555555;
+  --link-c: #0056b3;
+  --border-soft-skills-c: #bab7b7;
+  --underline-head-c: #2980b9;
+
+  /* font */
+  --main-fz: 12.5px;
+  --title-fz: 19px;
+  --detail-fz: 12px;
+  --strong-fz: 13px;
+  --head-fz: 22px;
+  --main-font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  /* padding  */
+  --pt-cv: 30px;
+  --pr-cv: 10px;
+  --pb-cv: 10px;
+  --pl-cv: 20px;
+
+  /* width */
+  --left-col-width: 50%;
+--right-col-width: 50%;
+
+/* space between columns */
+--space-between-cols: 20px;
+}
+.heading-section {
+  font-size: var(--head-fz) !important;
+  color: var(--head-c);
+  font-weight: bold;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  position: relative;
+}
+.heading-section:after {
+  content: "";
+  position: absolute;
+  left: 0%;
+  bottom: 0%;
+  width: 100%;
+  height: 3px;
+  background-color: var(--underline-head-c);
+  margin-top: 5px;
+}
+.sub-title {
+  font-size: var(--title-fz);
+  color: var(--sub-title-c);
+  font-weight: bold;
+  margin-top: 5px;
+}
+.detail {
+  font-size: var(--detail-fz);
+  color: var(--link-c);
+  font-weight: bold;
+}
+strong {
+  font-size: var(--strong-fz);
+  margin-right: 5px;
+}
+/* 
+=========================
+== End  General styles ==
+=========================
+*/
+.resume p {
+  font-size: var(--main-fz);
+}
+
+/* 
+== name, title and social links ==
+*/
+
+.resume .title-name-Contact .title-and-name {
+  font-weight: bold;
+  width: 50%;
+}
+
+.resume .title-name-Contact .title-and-name .name {
+  font-size: 3em;
+  line-height: 1;
+  text-transform: capitalize;
+}
+.resume .title-name-Contact .title-and-name .title {
+  font-size: var(--title-fz);
+  color: var(--head-c);
+}
+.resume .title-name-Contact .Contact {
+  width: 50%;
+}
+.resume .title-name-Contact .Contact ul {
+  display: block;
+  line-height: 0.8;
+  padding-top: 5px;
+}
+.resume .title-name-Contact .Contact ul li {
+  display: block;
+  line-height: 1.5;
+  font-size: var(--main-fz);
+}
+.resume .resume-container {
+  gap: var(--space-between-cols);
+
+}
+.resume-container .left-column {
+  width: var(--left-col-width);
+}
+.resume-container .left-column .skills-content p {
+  line-height: 1.5;
+}
+.resume-container .right-column {
+  width: var(--right-col-width);
+}
+.education-certification ul {
+
+  justify-content: space-between;
+  flex-wrap: wrap;
+  list-style: inside;
+  font-size: var(--main-fz);
+}
+.education-certification ul li {
+  width: 50%;
+}
+.resume-container .left-column .Soft-skills ul {
+  flex-wrap: wrap;
+  font-size: var(--main-fz);
+  justify-content: space-between;
+}
+.resume-container .left-column .Soft-skills div {
+  justify-content: space-between;
+  margin: 10px 0;
+}
+.resume-container .left-column .Soft-skills li {
+  border: 1px solid var(--border-soft-skills-c);
+  border-radius: 7px;
+  padding: 5px;
+  width: fit-content;
+  -webkit-border-radius: 7px;
+  -moz-border-radius: 7px;
+  -ms-border-radius: 7px;
+  -o-border-radius: 7px;
+}  
+.print {
+  font-size: var(--main-fz);
+  background-color: var(--link-c);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  position: fixed;
+  padding: 10px;
+  border-radius: 5px;
+  bottom: 10px;
+  right: 10px;
+  opacity: 0.5;
+  transition: opacity 0.3s ease;
+}
+.print:hover {
+  opacity: 1;
+}
+@media print {
+
+  .print {
+    display: none; 
+  }
+} 
